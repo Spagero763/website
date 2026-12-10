@@ -59,6 +59,28 @@ export type Role = {
 
 export const roles: Role[] = [
   {
+    org: "Cruce",
+    role: "Founder and Engineer",
+    period: "Oct 2026 - present",
+    kind: "Founder",
+    bullets: [
+      "Built and run a currency exchange agent on Celo mainnet, live at usecruce.xyz",
+      "Changes pesos, reais, naira and dollar stablecoins into each other across 56 pairs, with each hop quoted on three venues",
+      "Payment over x402, a guaranteed minimum or a refund on every quote, and crash-safe recovery so no leg is ever sent twice",
+    ],
+  },
+  {
+    org: "Gambit",
+    role: "Founder and Engineer",
+    period: "Jun 2026 - present",
+    kind: "Founder",
+    bullets: [
+      "Skill games for small stablecoin stakes inside MiniPay, live at bestgambit.live and accepted by MiniPay",
+      "Wrote the escrow contract on Celo mainnet that holds both players' stakes and pays the winner 95% in USDm, USDT or USDC",
+      "Built all five games and the mobile interface",
+    ],
+  },
+  {
     org: "Paycrypt",
     role: "Smart Contract Developer",
     period: "Jul 2025 - Mar 2026",
