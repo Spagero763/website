@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Countersign privacy policy</title>
+<meta name="description" content="What the Countersign app for Jira stores, where it is kept and how to remove it.">
+<style>
+:root{color-scheme:light;--ink:#1f1d1a;--muted:#57534b;--line:#d9d3c7;--paper:#f6f3ec;--sheet:#fcfbf7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:42rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+.brand{display:flex;align-items:center;gap:.5rem;font:600 15px/1 "Source Serif 4",Georgia,serif;padding-bottom:1rem;margin-bottom:2rem;border-bottom:1px solid var(--line)}
+h1{font:600 2rem/1.2 "Source Serif 4",Georgia,serif;margin:0 0 .5rem}
+h2{font:600 1.15rem/1.3 "Source Serif 4",Georgia,serif;margin:2.25rem 0 .5rem}
+p,li{margin:.5rem 0}
+ul{padding-left:1.25rem}
+.meta{color:var(--muted);margin:0 0 2rem}
+a{color:inherit}
+</style>
+</head>
+<body>
+<main>
+<div class="brand"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x=".75" y=".75" width="14.5" height="14.5" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="4" y="4" width="8" height="5" fill="currentColor"/></svg>Countersign</div>
+<h1>Privacy policy</h1>
+<p class="meta">Countersign is a Forge app for Jira, built by Afolabi Spagero. Last updated 15 December 2026.</p>
+
+<h2>What the app stores</h2>
+<ul>
+<li>Disposal jobs: the manifest of hardware (asset keys, tags, serial numbers), the vendor chosen and the linked work item key.</li>
+<li>The custody log: hand-offs, sightings and certificate lines, with the time each was recorded.</li>
+<li>Atlassian account IDs of the people who create jobs and record evidence, and the names typed in as witnesses to a hand-off.</li>
+<li>Certificates uploaded or pasted for a job, and the vendor register kept by the site.</li>
+<li>Claims a vendor enters through a signed vendor link.</li>
+</ul>
+
+<h2>Where it is kept</h2>
+<p>Everything is kept in Forge storage on the Jira site where the app is installed. Atlassian hosts it. The app has no server of its own and sends no data outside Atlassian.</p>
+
+<h2>What it reads</h2>
+<p>With the permission of the signed-in user, the app reads work items, Assets objects named on a disposal request and the project workflows it is asked to gate. It writes one issue property, <code>countersign.gate</code>, and, when an admin asks, a workflow validator.</p>
+
+<h2>What vendors see</h2>
+<p>A vendor link shows the job title, the vendor's own name and the tags or serial numbers on that one job. It works only until the date shown on it, and the firm can withdraw it at any time.</p>
+
+<h2>How long it is kept, and removal</h2>
+<p>Records stay until the site removes them. Sample jobs can be removed from the jobs list. Uninstalling the app removes its stored data in line with Atlassian's Forge data retention. A site admin can ask for any record to be deleted by writing to the address below.</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:afolabispagero71@gmail.com">afolabispagero71@gmail.com</a></p>
+</main>
+</body>
+</html>
